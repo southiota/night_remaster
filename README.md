@@ -61,10 +61,9 @@
 ### 최신 개발 영상 (매일 자동 갱신)
 
 - 2026-11-25 [어쩐지 저녁 AI 비공식 리마스터 배포, 적 2배 헬2X 모드까지](https://www.youtube.com/watch?v=ZCTfXWT0zsI)
-- 2026-11-18 [어쩐지 저녁 헬 난이도 켰더니 잡기도 무시하는 보스, AI 비공식 리마스터 중간 점검](https://www.youtube.com/watch?v=mLfCON8rAIo)
-- 2026-11-13 [보스가 쉽다길래 열어 봤더니 연속기 9개 랜덤, 어쩐지 저녁 AI 비공식 리마스터](https://www.youtube.com/watch?v=4QuV1ZnYo3U)
-
-쇼츠: [고전 액션 게임 헬 보스](https://www.youtube.com/shorts/3sJT8maNopI) · [종석의 콤보 9개는 주사위로](https://www.youtube.com/shorts/GrE95TZHd4s) · [발차기 여섯 번 연타](https://www.youtube.com/shorts/P9-f6me82h0)
+- 2026-11-21 [고전 액션 게임 헬 보스, 연타 전부 틀어 봤다 · AI 비공식 리마스터](https://www.youtube.com/watch?v=3sJT8maNopI)
+- 2026-11-20 [종석의 콤보 9개는 주사위로, 어쩐지저녁 [AI 비공식 리마스터]](https://www.youtube.com/watch?v=GrE95TZHd4s)
+- 2026-11-19 [발차기 여섯 번 연타, 격투게임식 판정 추가 | AI 비공식 리마스터](https://www.youtube.com/watch?v=P9-f6me82h0)
 
 전체 영상: [유튜브 고전리마스터](https://www.youtube.com/channel/UCsccQogob4VEzw6-lbLhcig)
 
