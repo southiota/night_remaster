@@ -63,9 +63,8 @@
 - 2026-12-06 [AI 게임개발, 모션을 늘리는 대신 시스템을 바꿨다 — 어쩐지 저녁 평행우주 새 시즌 AI 비공식 리마스터 기획](https://www.youtube.com/watch?v=2Lg3Abz76QE)
 - 2026-11-25 [어쩐지 저녁 AI 비공식 리마스터 배포, 적 2배 헬2X 모드까지](https://www.youtube.com/watch?v=ZCTfXWT0zsI)
 - 2026-11-18 [어쩐지 저녁 헬 난이도 켰더니 잡기도 무시하는 보스, AI 비공식 리마스터 중간 점검](https://www.youtube.com/watch?v=mLfCON8rAIo)
-- 2026-11-13 [보스가 쉽다길래 열어 봤더니 연속기 9개 랜덤, 어쩐지 저녁 AI 비공식 리마스터](https://www.youtube.com/watch?v=4QuV1ZnYo3U)
 
-쇼츠: [고전 액션 게임 헬 보스](https://www.youtube.com/shorts/3sJT8maNopI) · [종석의 콤보 9개는 주사위로](https://www.youtube.com/shorts/GrE95TZHd4s) · [발차기 여섯 번 연타](https://www.youtube.com/shorts/P9-f6me82h0)
+쇼츠: [AI 비공식 리마스터](https://www.youtube.com/shorts/Q7W8rquO3kw) · [고전 액션 게임 헬 보스](https://www.youtube.com/shorts/3sJT8maNopI) · [종석의 콤보 9개는 주사위로](https://www.youtube.com/shorts/GrE95TZHd4s)
 
 전체 영상: [유튜브 고전리마스터](https://www.youtube.com/channel/UCsccQogob4VEzw6-lbLhcig)
 
