@@ -1,9 +1,9 @@
 # 어쩐지 좋은일이 생길것 같은 저녁 — HD 리마스터
 
 <!-- TOP_VIDEO_START -->
-[![어우 좋아 하다가 갇혔다, 낙법 없는 고전게임 AI 비공식 리마스터](https://i.ytimg.com/vi/9fmpYA2JVDY/hqdefault.jpg)](https://www.youtube.com/watch?v=9fmpYA2JVDY)
+[![어쩐지 저녁 어나더 진, 초필살기로 종석 잡았다 · AI 비공식 리마스터 시즌2 첫 테스트](https://i.ytimg.com/vi/jl3y3ATyMOY/hqdefault.jpg)](https://www.youtube.com/watch?v=jl3y3ATyMOY)
 
-▶ **최신 개발 영상 (2026-12-11)**: [어우 좋아 하다가 갇혔다, 낙법 없는 고전게임 AI 비공식 리마스터](https://www.youtube.com/watch?v=9fmpYA2JVDY)
+▶ **최신 개발 영상 (2026-12-09)**: [어쩐지 저녁 어나더 진, 초필살기로 종석 잡았다 · AI 비공식 리마스터 시즌2 첫 테스트](https://www.youtube.com/watch?v=jl3y3ATyMOY)
 <!-- TOP_VIDEO_END -->
 
 1997년 T.G Entertainment 의 DOS 벨트스크롤 액션 게임 「어쩐지 좋은일이 생길것 같은 저녁」을
@@ -60,12 +60,11 @@
 
 ### 최신 개발 영상 (매일 자동 갱신)
 
-- 2026-12-11 [어우 좋아 하다가 갇혔다, 낙법 없는 고전게임 AI 비공식 리마스터](https://www.youtube.com/watch?v=9fmpYA2JVDY)
-- 2026-12-10 [어쩐지 저녁 보스전: 눕다가 단공일섬세 (AI 비공식 리마스터)](https://www.youtube.com/watch?v=tggYr4_8IC8)
-- 2026-12-09 [AI 비공식 리마스터 고전 액션 게임, 모션 모자라 캔슬 게이지](https://www.youtube.com/watch?v=I4k4DsN0Ccw)
 - 2026-12-09 [어쩐지 저녁 어나더 진, 초필살기로 종석 잡았다 · AI 비공식 리마스터 시즌2 첫 테스트](https://www.youtube.com/watch?v=jl3y3ATyMOY)
+- 2026-12-06 [AI 게임개발, 모션을 늘리는 대신 시스템을 바꿨다 — 어쩐지 저녁 평행우주 새 시즌 AI 비공식 리마스터 기획](https://www.youtube.com/watch?v=2Lg3Abz76QE)
+- 2026-11-25 [어쩐지 저녁 AI 비공식 리마스터 배포, 적 2배 헬2X 모드까지](https://www.youtube.com/watch?v=ZCTfXWT0zsI)
 
-쇼츠: [왜 고전게임 보스는 안 움직일까? AI 비공식 리마스터로 비교](https://www.youtube.com/shorts/9yVEVmOX9WE)
+쇼츠: [킹오파 루갈처럼 지나가랬더니 적을 끌고 간다 | AI 비공식 리마스터](https://www.youtube.com/shorts/oAKvNACbseY) · [어우 좋아 하다가 갇혔다](https://www.youtube.com/shorts/9fmpYA2JVDY) · [어쩐지 저녁 보스전: 눕다가 단공일섬세](https://www.youtube.com/shorts/tggYr4_8IC8)
 
 전체 영상: [유튜브 고전리마스터](https://www.youtube.com/channel/UCsccQogob4VEzw6-lbLhcig)
 
