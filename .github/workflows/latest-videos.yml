@@ -21,5 +21,11 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -am "README: 최신 개발 영상 자동 갱신"
-            git push
+            # GitHub 이 가끔 응답하지 않는다(12-19: 5분 뒤 시간 초과) — 60초에 끊고 세 번까지 다시
+            for i in 1 2 3; do
+              if timeout 60 git push; then exit 0; fi
+              sleep 20
+              timeout 60 git pull --rebase || true
+            done
+            exit 1
           fi
