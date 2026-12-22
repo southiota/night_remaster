@@ -65,7 +65,7 @@
 - 2026-12-09 [어쩐지 저녁 어나더 진, 초필살기로 종석 잡았다 · AI 비공식 리마스터 시즌2 첫 테스트](https://www.youtube.com/watch?v=jl3y3ATyMOY)
 - 2026-12-06 [AI 게임개발, 모션을 늘리는 대신 시스템을 바꿨다 — 어쩐지 저녁 평행우주 새 시즌 AI 비공식 리마스터 기획](https://www.youtube.com/watch?v=2Lg3Abz76QE)
 
-쇼츠: [클로드 코드가 이름 지은 기술](https://www.youtube.com/shorts/4l_3_FDEhTU) · [킹오파 루갈처럼 지나가랬더니 적을 끌고 간다 | AI 비공식 리마스터](https://www.youtube.com/shorts/oAKvNACbseY) · [어우 좋아 하다가 갇혔다](https://www.youtube.com/shorts/9fmpYA2JVDY)
+쇼츠: [AI 게임개발](https://www.youtube.com/shorts/SrGcjXo6qjA) · [고전게임 리마스터 중 모션 반대로 나온 순간](https://www.youtube.com/shorts/H_gP5W2P8xg) · [최종 보스 목숨 ×7이 하나씩 줄어든다](https://www.youtube.com/shorts/iIvqOWKawko)
 
 전체 영상: [유튜브 고전리마스터](https://www.youtube.com/channel/UCsccQogob4VEzw6-lbLhcig)
 
