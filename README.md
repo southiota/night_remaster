@@ -1,9 +1,9 @@
 # 어쩐지 좋은일이 생길것 같은 저녁 — HD 리마스터
 
 <!-- TOP_VIDEO_START -->
-[![AI로 게임 만들기, 어쩐지 저녁에 정착한 이유](https://i.ytimg.com/vi/LAnoR4nANds/hqdefault.jpg)](https://www.youtube.com/watch?v=LAnoR4nANds)
+[![어쩐지 저녁 시즌2 베타 0.1 배포, 심연 모드 14:59 기록 · AI 비공식 리마스터](https://i.ytimg.com/vi/BGd_mb-qT4E/hqdefault.jpg)](https://www.youtube.com/watch?v=BGd_mb-qT4E)
 
-▶ **최신 개발 영상 (2026-12-21)**: [AI로 게임 만들기, 어쩐지 저녁에 정착한 이유](https://www.youtube.com/watch?v=LAnoR4nANds)
+▶ **최신 개발 영상 (2026-12-22)**: [어쩐지 저녁 시즌2 베타 0.1 배포, 심연 모드 14:59 기록 · AI 비공식 리마스터](https://www.youtube.com/watch?v=BGd_mb-qT4E)
 <!-- TOP_VIDEO_END -->
 
 1997년 T.G Entertainment 의 DOS 벨트스크롤 액션 게임 「어쩐지 좋은일이 생길것 같은 저녁」을
@@ -60,12 +60,12 @@
 
 ### 최신 개발 영상 (매일 자동 갱신)
 
+- 2026-12-22 [어쩐지 저녁 시즌2 베타 0.1 배포, 심연 모드 14:59 기록 · AI 비공식 리마스터](https://www.youtube.com/watch?v=BGd_mb-qT4E)
 - 2026-12-21 [AI로 게임 만들기, 어쩐지 저녁에 정착한 이유](https://www.youtube.com/watch?v=LAnoR4nANds)
 - 2026-12-19 [어쩐지 저녁 3차, 목숨 7개짜리 최종 보스 클리어 · AI 비공식 리마스터](https://www.youtube.com/watch?v=HpKWEAmFVss)
 - 2026-12-18 [한 방에 쓰러진 다크 종석, 어쩐지 저녁 어나더 진 2차 · AI 비공식 리마스터](https://www.youtube.com/watch?v=ERbxGvFcCPE)
-- 2026-12-09 [어쩐지 저녁 어나더 진, 초필살기로 종석 잡았다 · AI 비공식 리마스터 시즌2 첫 테스트](https://www.youtube.com/watch?v=jl3y3ATyMOY)
 
-쇼츠: [AI 게임개발, 지시를 딴 뜻으로 해석](https://www.youtube.com/shorts/SrGcjXo6qjA) · [고전게임 리마스터 중 모션 반대로 나온 순간](https://www.youtube.com/shorts/H_gP5W2P8xg) · [최종 보스 목숨 ×7이 하나씩 줄어든다](https://www.youtube.com/shorts/iIvqOWKawko)
+쇼츠: [심연 모드 4분 생존, 어쩐지 저녁 필살기 연타](https://www.youtube.com/shorts/kPpwcUFPe4Q) · [AI 게임개발, 지시를 딴 뜻으로 해석](https://www.youtube.com/shorts/SrGcjXo6qjA) · [고전게임 리마스터 중 모션 반대로 나온 순간](https://www.youtube.com/shorts/H_gP5W2P8xg)
 
 전체 영상: [유튜브 고전리마스터](https://www.youtube.com/channel/UCsccQogob4VEzw6-lbLhcig)
 
