@@ -65,7 +65,7 @@
 - 2026-12-19 [어쩐지 저녁 3차, 목숨 7개짜리 최종 보스 클리어 · AI 비공식 리마스터](https://www.youtube.com/watch?v=HpKWEAmFVss)
 - 2026-12-18 [한 방에 쓰러진 다크 종석, 어쩐지 저녁 어나더 진 2차 · AI 비공식 리마스터](https://www.youtube.com/watch?v=ERbxGvFcCPE)
 
-쇼츠: [심연 모드 4분 생존, 어쩐지 저녁 필살기 연타](https://www.youtube.com/shorts/kPpwcUFPe4Q) · [AI 게임개발, 지시를 딴 뜻으로 해석](https://www.youtube.com/shorts/SrGcjXo6qjA) · [고전게임 리마스터 중 모션 반대로 나온 순간](https://www.youtube.com/shorts/H_gP5W2P8xg)
+쇼츠: [회피 기술: 몸을 입자로 쪼갰다 합친다](https://www.youtube.com/shorts/Cb8Osefil58) · [심연 모드 4분 생존, 어쩐지 저녁 필살기 연타](https://www.youtube.com/shorts/kPpwcUFPe4Q) · [AI 게임개발, 지시를 딴 뜻으로 해석](https://www.youtube.com/shorts/SrGcjXo6qjA)
 
 전체 영상: [유튜브 고전리마스터](https://www.youtube.com/channel/UCsccQogob4VEzw6-lbLhcig)
 
